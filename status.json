@@ -3,7 +3,8 @@
  "signed": "2026-12-31",
  "keys": {
   "3cd5a44d3c04a8e7bd769e53d01b82339520a4aa346e02d412e586cdd3c81a75": "active",
+  "d3a4a72fdc4b60828ffd0668e6e9e8cbc8f08be590ea8cac3cac04586d4e4bf2": "active",
   "ee69d6d7214ab016b14d3ffb11da7153060638ae9831df74d9a28e2c8cde3b5b": "active"
  },
- "signature": "K5x609UJjaKZVFZudWkl/YRovf93VxJa4RlRb2B24FAoe+uENoeE8vTBI7JlUE+iRShTsbuFSiEy1r9sjs0ZAw=="
+ "signature": "bs4+TY5xuMQrL5LXxx55dkPNijW2aY9hsQlZYQXrKcwDCN7PEvGa1xJmQUh/AVu1Pb54JO/PsNTw1xe2jMdrDA=="
 }

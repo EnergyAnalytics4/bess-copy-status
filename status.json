@@ -2,7 +2,8 @@
  "kind": "status",
  "signed": "2026-12-31",
  "keys": {
+  "3cd5a44d3c04a8e7bd769e53d01b82339520a4aa346e02d412e586cdd3c81a75": "active",
   "ee69d6d7214ab016b14d3ffb11da7153060638ae9831df74d9a28e2c8cde3b5b": "active"
  },
- "signature": "yTSAIWYQ0TW0CpTxiMOYFE9PweVrtUIGu8WcoTe9UuVYxGSOfRPtwkMKPZHpybWe1zUhTgqcgmrJLlc2KDvKBA=="
+ "signature": "K5x609UJjaKZVFZudWkl/YRovf93VxJa4RlRb2B24FAoe+uENoeE8vTBI7JlUE+iRShTsbuFSiEy1r9sjs0ZAw=="
 }
